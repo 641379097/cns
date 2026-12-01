@@ -1,0 +1,8 @@
+proxies:
+  - name: 彩信直连
+    type: http
+    server: 10.0.0.200
+    port: 80
+    udp: false
+    headers:
+      Host: mmsc.vnet.mobi
