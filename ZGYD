@@ -1,17 +1,17 @@
-- name: 北京阿里云
-  type: vmess
-  server: 182.92.62.207
-  port: 80
-  uuid: baedefe2-4521-452c-b96b-438db889d767
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: http
-  http-opts:
-    path:
-      - /
-    headers:
-      Host:
-        - static-d.iqiyi.com
-  
+proxies:
+  - name: 北京阿里云
+    type: vmess
+    server: 182.92.62.207
+    port: 80
+    uuid: baedefe2-4521-452c-b96b-438db889d767
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: false
+    network: http
+    http-opts:
+      path:
+        - /
+      headers:
+        Host:
+          - static-d.iqiyi.com
